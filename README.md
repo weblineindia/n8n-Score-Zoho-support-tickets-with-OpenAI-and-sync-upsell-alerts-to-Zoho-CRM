@@ -33,7 +33,7 @@ Finally, the workflow filters results—only notifying the team when a genuine o
 
 ## Requirements to Use This Workflow
 
-* A running n8n instance (self-hosted or cloud).
+* A running [n8n account](https://n8n.partnerlinks.io/om1efg2qgvwi) (self-hosted or cloud).
 * A support platform capable of sending a JSON payload via Webhook.
 * **Zoho CRM** account with API access.
 * **OpenAI** account (API key) for the analysis agent.
